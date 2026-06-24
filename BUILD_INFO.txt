@@ -1,0 +1,4 @@
+Fixed GitHub Pages build - 2026-06-24 08:30:15 UTC
+Repo path: /hibret-insur/
+Router: HashRouter
+Service worker cache cleanup included
